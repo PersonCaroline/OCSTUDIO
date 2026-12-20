@@ -1,0 +1,21 @@
+
+{
+  "id": "/OCSTUDIO/",
+  "name": "OC Studio",
+  "short_name": "OC Studio",
+  "description": "Your personal creative universe.",
+  "start_url": "/OCSTUDIO/",
+  "scope": "/OCSTUDIO/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17151d",
+  "theme_color": "#17151d",
+  "icons": [
+    {
+      "src": "/OCSTUDIO/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
